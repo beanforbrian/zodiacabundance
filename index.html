@@ -176,6 +176,11 @@
   .about-photo { margin-bottom: 22px; }
   .about-photo img { width: 100%; border-radius: 8px; border: 3px solid var(--gold); display: block; }
   .about-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.85rem; color: var(--muted); text-align: center; margin-top: 8px; }
+  .press-grid { display: grid; grid-template-columns: 340px 1fr; gap: 40px; align-items: start; margin-top: 36px; }
+  @media (max-width: 760px) { .press-grid { grid-template-columns: 1fr; } }
+  .press-photo img { width: 100%; border-radius: 8px; border: 3px solid var(--gold); display: block; }
+  .press-photo figcaption { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.85rem; color: var(--muted); text-align: center; margin-top: 8px; }
+  .press-grid p { margin-bottom: 14px; }
 
   /* Guardrails */
   .note {
@@ -320,8 +325,8 @@
       </div>
       <div>
         <figure class="about-photo">
-          <img src="brian-wilson.jpg" alt="Brian Wilson">
-          <figcaption>Brian Wilson &mdash; founder, Zodiac Enterprises</figcaption>
+          <img src="brian-classroom.jpg" alt="Brian Wilson in his classroom in Rio de Janeiro">
+          <figcaption>Brian Wilson &mdash; teaching in Rio de Janeiro</figcaption>
         </figure>
         <div class="facts">
         <h3>At a glance</h3>
@@ -334,6 +339,24 @@
           <li><strong>Based in Brazil</strong> &mdash; coaching delivered remotely, worldwide</li>
         </ul>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="press">
+  <div class="wrap">
+    <p class="kicker">From the archives</p>
+    <h2>The gift that started it all</h2>
+    <div class="press-grid">
+      <figure class="press-photo">
+        <img src="clarion-ledger-1997.jpg" alt="The Clarion-Ledger, 1997: Son's gift renews father's life">
+        <figcaption>The Clarion-Ledger, 1997</figcaption>
+      </figure>
+      <div>
+        <p>In September 1997, The Clarion-Ledger told the story of a 23-year-old Brian giving a kidney to his father Herman &mdash; &ldquo;Son&rsquo;s gift renews father&rsquo;s life.&rdquo; The surgeon called it &ldquo;one of the healthiest kidneys he had ever seen.&rdquo;</p>
+        <p>That gift is where this coaching begins: a life shaped by donation, and a second chance received in 2026.</p>
+        <p><a href="https://beanforbrian.com" target="_blank" rel="noopener">Read Brian&rsquo;s full story at beanforbrian.com &rarr;</a></p>
       </div>
     </div>
   </div>
