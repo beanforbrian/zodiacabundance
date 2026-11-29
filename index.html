@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zodiac Abundance — Relocation Coaching &amp; Transplant Coaching | Zodiac Enterprises</title>
+<meta name="description" content="Mindset-first relocation coaching for people moving abroad, and peer coaching for transplant patients, donors, and their families — from Brian Wilson, Zodiac Enterprises LLC.">
+<style>
+  :root {
+    --forest: #1d3a2f;
+    --forest-deep: #12261e;
+    --gold: #c9a227;
+    --gold-soft: #e8d9a0;
+    --cream: #faf7f0;
+    --ink: #22302a;
+    --muted: #5c6b62;
+    --line: #e3ddd0;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.65;
+  }
+  h1, h2, h3, .sans {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+  a { color: var(--forest); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header {
+    background: var(--forest-deep);
+    color: var(--white);
+    padding: 18px 0;
+    position: sticky; top: 0; z-index: 10;
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .brand { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 1.25rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--white); text-decoration: none; font-weight: 700; }
+  .brand span { color: var(--gold); }
+  nav a { color: #dfe8e0; text-decoration: none; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.92rem; margin-left: 22px; }
+  nav a:hover { color: var(--gold-soft); }
+  .btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--forest-deep);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  .btn:hover { background: var(--gold-soft); }
+  .btn-outline {
+    display: inline-block;
+    border: 2px solid var(--forest);
+    color: var(--forest);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  .btn-outline:hover { background: var(--forest); color: var(--white); }
+
+  /* Hero */
+  .hero {
+    background: var(--forest);
+    color: var(--white);
+    padding: 84px 0 72px;
+  }
+  .hero .eyebrow {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: var(--gold-soft);
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 5vw, 3.1rem);
+    line-height: 1.15;
+    font-weight: 700;
+    max-width: 820px;
+  }
+  .hero p.lede {
+    font-size: 1.22rem;
+    color: #dfe8e0;
+    max-width: 720px;
+    margin: 22px 0 30px;
+  }
+  .hero .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero .btn { background: var(--gold); }
+  .hero .btn-ghost {
+    display: inline-block;
+    border: 2px solid #dfe8e0;
+    color: var(--white);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 11px 24px;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  .hero .btn-ghost:hover { border-color: var(--gold-soft); color: var(--gold-soft); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  section.alt { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .kicker {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.25; margin-bottom: 16px; color: var(--forest-deep); }
+  .lead { font-size: 1.15rem; color: var(--muted); max-width: 760px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 40px; }
+  @media (max-width: 760px) { .two-col { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 34px 30px;
+    display: flex; flex-direction: column;
+  }
+  .card.featured { background: var(--forest); color: var(--white); border-color: var(--forest); }
+  .card.featured h3 { color: var(--white); }
+  .card.featured p { color: #dfe8e0; }
+  .card.featured li { color: #dfe8e0; }
+  .card h3 { font-size: 1.45rem; margin-bottom: 6px; color: var(--forest-deep); }
+  .card .tag {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 10px;
+  }
+  .card p { margin-bottom: 14px; }
+  .card ul { margin: 0 0 20px 20px; }
+  .card li { margin-bottom: 8px; }
+  .card .btn, .card .btn-outline { align-self: flex-start; margin-top: auto; }
+
+  /* How it works */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 40px; }
+  @media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+  .step .num {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 2rem; font-weight: 700; color: var(--gold);
+  }
+  .step h3 { font-size: 1.1rem; margin: 8px 0 6px; color: var(--forest-deep); }
+  .step p { font-size: 0.98rem; color: var(--muted); }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 44px; align-items: start; }
+  @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } }
+  .about-grid p { margin-bottom: 14px; }
+  .facts {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 26px 28px;
+  }
+  .facts h3 { font-size: 1.05rem; margin-bottom: 14px; color: var(--forest-deep); }
+  .facts ul { list-style: none; }
+  .facts li { padding: 9px 0; border-top: 1px solid var(--line); font-size: 0.98rem; }
+  .facts li:first-child { border-top: none; }
+  .facts strong { color: var(--forest-deep); }
+
+  /* Guardrails */
+  .note {
+    background: #f4efe2;
+    border-left: 4px solid var(--gold);
+    padding: 22px 26px;
+    border-radius: 0 6px 6px 0;
+    margin-top: 36px;
+  }
+  .note p { font-size: 0.98rem; color: var(--muted); }
+  .note strong { color: var(--ink); }
+
+  /* CTA band */
+  .cta-band {
+    background: var(--forest-deep);
+    color: var(--white);
+    text-align: center;
+    padding: 72px 0;
+  }
+  .cta-band h2 { color: var(--white); }
+  .cta-band p { color: #dfe8e0; max-width: 640px; margin: 0 auto 28px; font-size: 1.12rem; }
+  .cta-band .contact-line { margin-top: 22px; font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 0.95rem; color: #b9c8bd; }
+  .cta-band .contact-line a { color: var(--gold-soft); }
+
+  footer {
+    background: var(--forest-deep);
+    color: #9db0a4;
+    padding: 34px 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 0.88rem;
+  }
+  footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+  footer a { color: #cdd9d0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">Zodiac <span>Abundance</span></a>
+    <nav>
+      <a href="#relocation">Relocation Coaching</a>
+      <a href="#transplant">Transplant Coaching</a>
+      <a href="#about">About Brian</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Zodiac Enterprises LLC &middot; Coaching for life&rsquo;s biggest moves</p>
+    <h1>Move abroad &mdash; and stay unbreakable through it.</h1>
+    <p class="lede">Mindset-first, one-to-one coaching for people planning a move to another country &mdash; and peer coaching for transplant patients, living donors, and the families who stand beside them. Built on a life actually lived on both sides of those journeys.</p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Discovery%20call%20—%20Zodiac%20Abundance">Book a free discovery call</a>
+      <a class="btn-ghost" href="#coaching">See the coaching</a>
+    </div>
+  </div>
+</section>
+
+<section id="coaching">
+  <div class="wrap">
+    <p class="kicker">Two ways to work with Brian</p>
+    <h2>Coaching for the moves that change everything</h2>
+    <p class="lead">Most help with a big move stops at paperwork. These programs start where the paperwork ends &mdash; with the person making the move, and the people who love them.</p>
+
+    <div class="two-col">
+      <div class="card featured" id="relocation">
+        <p class="tag">Lead offer</p>
+        <h3>Relocation Coaching</h3>
+        <p>For adults planning a move abroad in the next 6&ndash;12 months who feel overwhelmed &mdash; not by the forms, but by the human side: loneliness, culture shock, identity, family strain, and starting over socially.</p>
+        <ul>
+          <li><strong>Build community before you land,</strong> not after you arrive lonely.</li>
+          <li><strong>Resilience routines</strong> for culture shock, language frustration, homesickness, and bureaucratic setbacks.</li>
+          <li><strong>Keep identity and relationships intact</strong> while everything around you changes.</li>
+          <li>Practical orientation from lived experience &mdash; visas, passports, residency &mdash; supporting the mindset work, not replacing it.</li>
+        </ul>
+        <p><strong>Format:</strong> 8&ndash;12 weeks, one-to-one, by video plus async voice and text between sessions. Delivered remotely from Brazil.</p>
+        <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Discovery%20call%20—%20Relocation%20Coaching">Start with a discovery call</a>
+      </div>
+
+      <div class="card" id="transplant">
+        <p class="tag">Peer coaching</p>
+        <h3>Transplant Surgery Coaching</h3>
+        <p>For people preparing for, recovering from, or supporting a loved one through organ transplant surgery. Peer-based, practical, and human &mdash; from someone who has lived it from both sides of the operating table.</p>
+        <ul>
+          <li><strong>Living donor, 1997:</strong> Brian gave a kidney to his father at age 23.</li>
+          <li><strong>Transplant recipient, 2026:</strong> Brian received a kidney at Piedmont Hospital, Atlanta, on September 23, 2026.</li>
+          <li><strong>Mindset and resilience</strong> for the waiting, the surgery, and the long recovery after it.</li>
+          <li><strong>Practical preparation:</strong> appointments, medication routines, and building the community support that carries you through.</li>
+        </ul>
+        <p><strong>Format:</strong> One-to-one, peer-based coaching by video. For patients, donors, and family caregivers.</p>
+        <a class="btn-outline" href="mailto:brian@zodiacabundance.com?subject=Discovery%20call%20—%20Transplant%20Coaching">Start with a discovery call</a>
+      </div>
+    </div>
+
+    <div class="note">
+      <p><strong>What this coaching is not.</strong> Relocation coaching is not legal or immigration advice &mdash; Brian shares what he did and what he learned, including that his own Brazilian permanent-residence restoration is still in progress, and clients verify visa and residency steps with official sources or a licensed professional. Transplant coaching is peer support, not medical advice or clinical care &mdash; it never replaces your transplant team. If you are facing a medical decision, talk to your doctors first.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2>From first conversation to unbreakable</h2>
+    <div class="steps">
+      <div class="step">
+        <p class="num">01</p>
+        <h3>Discovery call</h3>
+        <p>A free, short conversation first. We check fit before anyone pays anything.</p>
+      </div>
+      <div class="step">
+        <p class="num">02</p>
+        <h3>Why this move</h3>
+        <p>Your reason for going, and what &ldquo;home&rdquo; has to mean for the move to work.</p>
+      </div>
+      <div class="step">
+        <p class="num">03</p>
+        <h3>Community map</h3>
+        <p>Who you will know, where, and how &mdash; planned before departure, not after arrival.</p>
+      </div>
+      <div class="step">
+        <p class="num">04</p>
+        <h3>Resilience toolkit</h3>
+        <p>Daily practices for the hard weeks, an arrival and first-90-days plan, and a review that sets up your next chapter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <p class="kicker">About Brian</p>
+        <h2>A teacher who has lived the moves he coaches</h2>
+        <p>Brian Wilson is an American from Jackson, Mississippi who has lived in Brazil since 2001 &mdash; about 80% of his adult life. He spent 26 years as a teacher, and now runs Zodiac Enterprises, a Georgia company built to be run from Brazil.</p>
+        <p>He knows what it is to leave everything familiar and build a life somewhere new &mdash; and what it costs when the community around you isn&rsquo;t there. He also knows the transplant journey from both sides: as a living kidney donor to his father in 1997, and as a kidney transplant recipient in 2026.</p>
+        <p>That is the ground this coaching stands on. Not theory. A life lived through the moves, the waiting, and the recovery &mdash; and a practice built to help other people through theirs.</p>
+      </div>
+      <div class="facts">
+        <h3>At a glance</h3>
+        <ul>
+          <li><strong>26 years</strong> as a teacher</li>
+          <li><strong>In Brazil since 2001</strong> &mdash; about 80% of his adult life</li>
+          <li><strong>Living kidney donor</strong> &mdash; September 15, 1997</li>
+          <li><strong>Kidney transplant recipient</strong> &mdash; September 23, 2026, Piedmont Hospital, Atlanta</li>
+          <li><strong>Founder</strong> &mdash; Zodiac Enterprises LLC, Georgia</li>
+          <li><strong>Based in Brazil</strong> &mdash; coaching delivered remotely, worldwide</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="wrap">
+    <p class="kicker" style="color: var(--gold-soft);">Begin</p>
+    <h2>Your move starts with a conversation.</h2>
+    <p>Book a free discovery call. Tell Brian where you&rsquo;re headed &mdash; a new country, a transplant, or both &mdash; and find out whether working together is the right next step.</p>
+    <a class="btn" href="mailto:brian@zodiacabundance.com?subject=Discovery%20call%20—%20Zodiac%20Abundance">Book a free discovery call</a>
+    <p class="contact-line">Email <a href="mailto:brian@zodiacabundance.com">brian@zodiacabundance.com</a> &middot; Phone <a href="tel:+17702095330">(770) 209-5330</a> &middot; Instagram <a href="https://www.instagram.com/punchlinehunter" target="_blank" rel="noopener">@punchlinehunter</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Zodiac Enterprises LLC &middot; zodiacabundance.com</span>
+    <span><a href="https://beanforbrian.com" target="_blank" rel="noopener">beanforbrian.com</a> &middot; A Georgia company, run from Brazil</span>
+  </div>
+</footer>
+
+</body>
+</html>
